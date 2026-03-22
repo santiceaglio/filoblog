@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&amp;family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#e2e2e2",
+              "on-secondary-container": "#1b1c1c",
+              "secondary-fixed-dim": "#acabab",
+              "secondary": "#5f5e5e",
+              "on-secondary": "#ffffff",
+              "background": "#f9f9f9",
+              "tertiary-fixed": "#5e5e5e",
+              "surface-container-lowest": "#ffffff",
+              "on-surface": "#1a1c1c",
+              "surface-tint": "#5f5e5e",
+              "on-error-container": "#410002",
+              "on-tertiary-fixed": "#ffffff",
+              "primary-fixed": "#5f5e5e",
+              "primary-fixed-dim": "#474746",
+              "primary-container": "#3c3b3b",
+              "surface-container-high": "#e8e8e8",
+              "outline-variant": "#c6c6c6",
+              "on-background": "#1a1c1c",
+              "surface-container": "#eeeeee",
+              "on-tertiary-container": "#ffffff",
+              "inverse-primary": "#c8c6c5",
+              "outline": "#777777",
+              "primary": "#000000",
+              "tertiary": "#3b3b3b",
+              "on-tertiary": "#e2e2e2",
+              "inverse-surface": "#2f3131",
+              "surface-dim": "#dadada",
+              "surface-variant": "#e2e2e2",
+              "secondary-container": "#d6d4d3",
+              "on-primary-fixed-variant": "#e5e2e1",
+              "on-tertiary-fixed-variant": "#e2e2e2",
+              "on-secondary-fixed-variant": "#3b3b3b",
+              "on-secondary-fixed": "#1b1c1c",
+              "error-container": "#ffdad6",
+              "on-error": "#ffffff",
+              "on-primary": "#e5e2e1",
+              "on-surface-variant": "#474747",
+              "inverse-on-surface": "#f1f1f1",
+              "tertiary-fixed-dim": "#474747",
+              "surface": "#f9f9f9",
+              "secondary-fixed": "#c8c6c6",
+              "surface-bright": "#f9f9f9",
+              "tertiary-container": "#747474",
+              "on-primary-fixed": "#ffffff",
+              "on-primary-container": "#ffffff",
+              "surface-container-low": "#f3f3f3",
+              "error": "#ba1a1a"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Newsreader"],
+              "label": ["Public Sans"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 1.25rem;
+        }
+        body {
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+            font-family: 'Newsreader', serif;
+        }
+        .serif-italic { font-family: 'Newsreader', serif; font-style: italic; }
+        .sans-label { font-family: 'Public Sans', sans-serif; }
+        .prose {
+            max-width: none;
+        }
+        .prose h2 {
+            font-size: 1.875rem;
+            font-weight: 600;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+        .prose h3 {
+            font-size: 1.5rem;
+            font-weight: 500;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            font-style: italic;
+        }
+        .prose p {
+            margin-bottom: 1.25rem;
+            line-height: 1.6;
+        }
+        .prose ul, .prose ol {
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+        }
+        .prose li {
+            margin-bottom: 0.5rem;
+        }
+        .prose blockquote {
+            border-left: 4px solid #777;
+            padding-left: 1rem;
+            font-style: italic;
+            margin: 1.5rem 0;
+            color: #474747;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-container selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-stone-50/80 dark:bg-stone-900/80 backdrop-blur-md border-b border-stone-200/15 dark:border-stone-800/15">
+<div class="flex justify-between items-center px-12 py-6 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-serif font-bold text-stone-950 dark:text-stone-50">Operante Libre</div>
+<div class="hidden md:flex items-center space-x-12">
+<a class="text-stone-500 dark:text-stone-400 font-sans uppercase tracking-widest text-[10px] hover:text-stone-950 dark:hover:text-stone-50 transition-colors duration-200" href="index.html">Inicio</a>
+<a class="text-stone-500 dark:text-stone-400 font-sans uppercase tracking-widest text-[10px] hover:text-stone-950 dark:hover:text-stone-50 transition-colors duration-200" href="#">Críticas</a>
+<a class="text-stone-500 dark:text-stone-400 font-sans uppercase tracking-widest text-[10px] hover:text-stone-950 dark:hover:text-stone-50 transition-colors duration-200" href="#">Ensayos</a>
+<a class="text-stone-500 dark:text-stone-400 font-sans uppercase tracking-widest text-[10px] hover:text-stone-950 dark:hover:text-stone-50 transition-colors duration-200" href="#">Sobre mí</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-stone-900 dark:text-stone-100">search</button>
+<button class="px-6 py-2 bg-primary text-on-primary font-label text-[10px] uppercase tracking-[0.2em] hover:bg-primary-container transition-colors">Contacto</button>
+</div>
+</div>
+</nav>
+
+<!-- Sidebar -->
+<aside class="hidden lg:flex flex-col w-64 fixed left-0 top-20 h-screen p-8 bg-stone-50 dark:bg-stone-950 border-r border-stone-200 dark:border-stone-800">
+<div class="mb-12">
+<h2 class="text-lg font-serif italic text-stone-900 dark:text-stone-100">Escritos Especializados</h2>
+<p class="font-sans text-[10px] uppercase tracking-widest text-stone-500">Archivos Académicos</p>
+</div>
+<nav class="space-y-1">
+<a class="flex items-center gap-3 p-3 font-sans text-xs tracking-wider text-stone-500 hover:bg-stone-100 dark:hover:bg-stone-900 transition-transform scale-98" href="#">
+<span class="material-symbols-outlined">pets</span>
+<span>Conducta Animal</span>
+</a>
+<a class="flex items-center gap-3 p-3 font-sans text-xs tracking-wider text-stone-500 hover:bg-stone-100 dark:hover:bg-stone-900 transition-transform scale-98" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span>Conducta Humana</span>
+</a>
+<a class="flex items-center gap-3 p-3 font-sans text-xs tracking-wider text-stone-500 hover:bg-stone-100 dark:hover:bg-stone-900 transition-transform scale-98" href="#">
+<span class="material-symbols-outlined">science</span>
+<span>Investigación Básica</span>
+</a>
+<a class="flex items-center gap-3 p-3 font-sans text-xs tracking-wider text-stone-500 hover:bg-stone-100 dark:hover:bg-stone-900 transition-transform scale-98" href="#">
+<span class="material-symbols-outlined">biotech</span>
+<span>Investigación Aplicada</span>
+</a>
+<a class="flex items-center gap-3 p-3 font-sans text-xs tracking-wider text-stone-500 hover:bg-stone-100 dark:hover:bg-stone-900 transition-transform scale-98" href="#">
+<span class="material-symbols-outlined">psychology</span>
+<span>Psicoterapias Basadas en Evidencia</span>
+</a>
+</nav>
+</aside>
+
+<main class="lg:ml-64 pt-32 pb-20 px-6 md:px-12 max-w-5xl">
+<!-- Article Header -->
+<header class="mb-16">
+  <h1 class="text-4xl md:text-5xl font-headline font-bold tracking-tight text-on-surface mb-6">
+    Teorías actuales y evidencia a favor del origen sub-cortical del espectro autista (TEA): Un análisis lógico-epistemológico
+  </h1>
+  <div class="flex justify-between items-start gap-4 text-on-surface-variant">
+    <div class="flex flex-col">
+      <span class="sans-label text-sm uppercase tracking-wider">Santiago Ceaglio</span>
+      <time class="sans-label text-sm uppercase tracking-wider mt-1">Febrero, 2026</time>
+    </div>
+    <div>
+      <span class="sans-label text-xs uppercase tracking-wider bg-surface-container px-3 py-1">Neurociencia / Epistemología</span>
+    </div>
+  </div>
+</header>
+
+<!-- Featured Image (optional) -->
+<section class="mb-12">
+<div class="relative w-full aspect-[21/9] bg-surface-container overflow-hidden">
+<img alt="B.F. Skinner" class="w-full h-full object-cover" src="neuron.jpg" style="object-position: center 0%;"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent"></div>
+</div>
+<div class="mt-4 flex justify-end">
+<span class="sans-label text-[9px] uppercase tracking-widest text-on-surface-variant italic">Fig. 1: Neural System</span>
+</div>
+</section>
+
+<!-- Article Content -->
+<div class="prose prose-lg max-w-none font-body text-on-surface leading-relaxed">
+
+<h2>Introducción</h2>
+<p>En las últimas décadas, la investigación sobre el trastorno del espectro autista (TEA) se ha centrado predominantemente en la corteza cerebral, en gran medida por su accesibilidad mediante técnicas de neuroimagen convencionales. Sin embargo, un conjunto creciente de investigaciones propone un cambio de paradigma, esto es, dirigir la mirada hacia estructuras subcorticales filogenéticamente antiguas, particularmente el colículo superior (CS) y el tronco encefálico. Este trabajo analiza críticamente tres artículos fundamentales que convergen en esta perspectiva: la hipótesis de la "disfunción cerebral primitiva" de Jure (2022), el estudio neurofisiológico de Ferrarese y Asari (2025) sobre el circuito V1-CS en modelos murinos de TEA, y la síntesis de London y colaboradores (2024) sobre el rol del tronco encefálico y el cerebelo en el autismo. El objetivo es evaluar la solidez de sus argumentos e identificar sus alcances y limitaciones epistemológicas.</p>
+
+<h2>Una breve revisión</h2>
+<p>Haciendo un resumen de las ideas principales de los artículos analizados podemos encontrar que en el texto de Jure (2022), se plantea la hipótesis de la "disfunción cerebral primitiva", que sitúa al colículo superior (CS) como epicentro patogénico del TEA. El autor argumenta que el CS, una estructura subcortical madura al nacer, integra información sensorial, regula respuestas automáticas y guía el desarrollo cortical. Su disfunción explicaría síntomas diversos del autismo (atención global, procesamiento facial, integración multisensorial, alexitimia) y la alta prevalencia de TEA en ceguera congénita total (Jure, 2022, pp. 1-15). Por otro lado, en el texto de Ferrarese y Asari (2025), se investiga el aprendizaje sensorial atípico en un modelo murino de TEA (Scn2a+/-). Demuestran que la modulación contextual de las neuronas del CS depende de la retroalimentación desde la corteza visual V1. En los ratones mutantes, esta vía V1-CS no funciona, impidiendo la adaptación a contextos estables y provocando sobreestimación de la volatilidad ambiental, lo que constituye un mecanismo neurofisiológico para los fenotipos sensoriales atípicos en el autismo (Ferrarese & Asari, 2025, pp. 1-12). Finalmente en el texto de London et al. (2024), se sintetiza la evidencia sobre el rol del troncoencéfalo y cerebelo en el TEA, criticando el sesgo cortical histórico ("buscar la llave donde está la farola"). Destacan que estas regiones albergan centros neuromoduladores (dopamina, noradrenalina, serotonina) y núcleos sensoriales (complejo olivar superior), cuyas anomalías se asocian con déficits atencionales, de procesamiento auditivo y de regulación autonómica en autismo. Proponen nuevas herramientas (pupilometría, tamizaje neonatal, neuroimagen de alta resolución) para estudiarlas (London et al., 2024, pp. 1-3).</p>
+<p>Presentadas las formulaciones principales de los artículos, objeto de nuestros estudios, veamos a continuación algunas de las tesis que comparten entre ellos, realizando un breve análisis epistemológico en cada caso.</p>
+
+<h2>Tesis 1</h2>
+<p><strong>“Las estructuras subcorticales, especialmente el tronco encefálico y el colículo superior, desempeñan un papel fundamental y temprano en la patogénesis del TEA.”</strong></p>
+<p>Esta tesis, común a los tres artículos, sostiene que las estructuras subcorticales han sido sistemáticamente subestimadas en la investigación del TEA. Jure (2022) fundamenta esta posición en la madurez funcional temprana del colículo superior, que alcanza su plena capacidad operativa en el momento del nacimiento. Durante la infancia, esta estructura actúa como filtro de la información sensorial y guía el desarrollo de los circuitos corticales, especialmente en el procesamiento de rostros y movimientos biológicos (Jure, 2022, pp. 8-9). 
+Un argumento empírico central es la alta prevalencia de autismo en la ceguera congénita total, en contraste con la ceguera adquirida. Este hallazgo subraya la importancia crítica de la entrada visual postnatal temprana para el desarrollo social, sugiriendo que la privación de estímulos visuales dirigidos al CS compromete irreversiblemente dicho desarrollo (Jure, 2022, pp. 2-3).
+London y colaboradores (2024) complementan esta visión con una crítica epistemológica: la neurociencia ha incurrido en el error de "buscar la llave donde está la farola", concentrando sus esfuerzos en la corteza por su accesibilidad técnica mientras ignoraba regiones profundas como el troncoencéfalo. Destacan que esta región alberga los principales centros neuromoduladores (dopamina, norepinefrina, serotonina), cuyas alteraciones están implicadas en el TEA y son el blanco de la mayoría de los psicofármacos utilizados (London et al., 2024, p. 2). Además, documentan anomalías en la distribución de neuronas dopaminérgicas en modelos animales de autismo y déficits de desenganche atencional asociados con una mayor activación tónica del locus coeruleus (London et al., 2024, p. 2).</p>
+
+<h3>Análisis epistemológico</h3>
+<p><strong>Problemas de inferencia causal.</strong> Si bien la asociación entre ceguera congénita y autismo es robusta, establecer una relación causal directa entre privación visual postnatal y disfunción colicular como causa única del TEA resulta problemático. La ceguera congénita desencadena una reorganización cortical masiva. Como documentan Merabet y Pascual-Leone (2010), la privación sensorial temprana se asocia con cambios neuroplásticos cross-modales en los que las áreas cerebrales normalmente dedicadas al sentido perdido son reclutadas por las modalidades sensoriales preservadas (Merabet & Pascual-Leone, 2010, p. 44). En personas ciegas congénitas, la corteza visual se activa durante tareas táctiles y auditivas, evidenciando una reorganización global del cerebro (Merabet & Pascual-Leone, 2010, p. 46). Por tanto, el fenotipo autista en esta población podría deberse a una reorganización sistémica y no necesariamente a una disfunción aislada del CS.</p>
+<p><strong>Falacia de la causa única.</strong> Inferir que porque el CS es importante en el neurodesarrollo típico, su disfunción constituye el epicentro del TEA representa un salto lógico injustificado. La evidencia actual indica que no hay una única causa raíz del autismo, sino una compleja interacción de factores genéticos y ambientales (Khachadourian et al., 2025). La búsqueda de explicaciones monocausales ha sido históricamente problemática en la investigación del autismo, desde los desacreditados vínculos con vacunas hasta controversias sobre exposición prenatal a fármacos (McDonald, Pace, Blue, & Schwartz, 2012). En todos estos casos, la falacia consiste en confundir correlación con causalidad, ignorando que el autismo es un fenotipo conductual final común a múltiples vías etiopatogénicas (McDonald et al., 2012). El CS podría ser una "víctima" más que el "victimario" ya que factores genéticos o ambientales podrían alterar el cerebro temprano, y el CS, por su vulnerabilidad y posición estratégica, mostraría disfunción como parte de un cuadro más amplio. Esta posibilidad es consistente con la observación de que los estudios observacionales en autismo están particularmente expuestos a factores de confusión que pueden distorsionar las relaciones causales aparentes (Khachadourian et al., 2025).</p>
+<p><strong>Problemas de generalización desde modelos animales.</strong> El estudio de Ferrarese y Asari (2025) en ratones con haploinsuficiencia del gen Scn2a+/- muestra patrones anómalos en las neuronas del CS; no se adaptan a entornos estables y sobreestiman la volatilidad ambiental (Ferrarese & Asari, 2025, p. 4). Sin embargo, este modelo representa solo un subconjunto de los TEA (aquellos con base genética específica). Extrapolar estos hallazgos a todo el espectro constituye una generalización indebida. Además, el hallazgo principal del estudio (que la disfunción colicular es consecuencia de una retroalimentación cortical anómala desde V1, no de una patología intrínseca del CS) socava la idea de que esta estructura sea un epicentro autónomo (Ferrarese & Asari, 2025, pp. 6-7).</p>
+<p><strong>Falacia mereológica.</strong> Desde la filosofía de la neurociencia, Bennett y Hacker (2003) advierten contra la falacia mereológica, esto es, atribuir a una parte de un ser vivo predicados psicológicos que sólo tienen sentido aplicados al ser vivo en su totalidad. Como reformula Harré (2012), aunque podamos describir el hipocampo como un "órgano para la memoria", esto no implica que el hipocampo recuerde (Harré, 2012, p. 4). Decir que el CS "guía el desarrollo cortical" o "toma decisiones implícitas" roza esta falacia. El CS puede ser condición de posibilidad para ciertos procesos, pero no sujeto de acción. La explicación neurocientífica gana precisión cuando evita este tipo de atribuciones (Harré, 2012, p. 7).</p>
+
+<h2>Tesis 2</h2>
+<p><strong>“La interacción bidireccional entre la subcorteza (especialmente el CS) y la corteza es un eje central en la fisiopatología del TEA.”</strong></p>
+<p>La segunda tesis propone que el TEA no puede entenderse como disfunción aislada, sino como alteración en la dinámica de circuitos que conectan subcorteza y corteza. Ferrarese y Asari (2025) aportan la evidencia más sólida argumentando que en condiciones normales, las proyecciones de retroalimentación desde la corteza visual V1 hacia el CS modulan las respuestas de sus neuronas en función del contexto ambiental (Ferrarese & Asari, 2025, p. 5). En ratones Scn2a+/-, esta modulación está ausente debido a señalización anómala de V1. La inhibición quimiogenética selectiva de la vía V1-CS abolió la modulación contextual tanto en ratones sanos como en modelos TEA, demostrando que esta interacción es necesaria para el aprendizaje sensorial implícito (Ferrarese & Asari, 2025, pp. 6-7).</p>
+<p>Jure (2022) complementa esta visión describiendo cómo el CS integra inputs visuales (vía magnocelular), auditivos y somatosensoriales en sus capas profundas, generando respuestas motoras automáticas ligadas a estados emocionales a través de sus conexiones con la sustancia gris periacueductal y el sistema dopaminérgico (Jure, 2022, p. 8). Funciones como el desenganche atencional, la integración multisensorial y las respuestas autonómicas (alteradas en TEA) encuentran correlato en estas capacidades del CS (Jure, 2022, pp. 4-5).</p>
+<p>London y colaboradores (2024) añaden que los sistemas neuromoduladores del troncoencéfalo modulan tanto la actividad cortical como subcortical, implicando que cualquier alteración en ellos repercute en todo el cerebro. La mayor activación tónica del locus coeruleus observada en TEA, reflejada en alteraciones pupilares, ejemplifica esta influencia global (London et al., 2024, p. 2).</p>
+
+<h3>Análisis epistemológico</h3>
+<p><strong>Fortaleza y límite de la evidencia experimental.</strong> El estudio de Ferrarese y Asari (2025) constituye la premisa más sólida, al proporcionar evidencia causal directa mediante manipulación quimiogenética. Sin embargo, su limitación principal es la especificidad, se centra en un solo gen (Scn2a) y en una sola modalidad sensorial (visual). No sabemos si este mecanismo es generalizable a otros genes asociados al TEA o a otras modalidades (auditiva, táctil). Podría tratarse de un mecanismo específico de este subtipo genético.</p>
+<p><strong>Evidencia indirecta en humanos.</strong> Las correlaciones que establece Jure (2022) entre funciones del CS y síntomas del TEA, aunque teóricamente sugerentes, carecen de respaldo empírico directo en humanos. Por ejemplo, la ausencia de respuesta a estímulos de aproximación (looming) observada en modelos animales con disfunción colicular no ha sido sistemáticamente replicada en personas con TEA mediante potenciales evocados o pupilometría. Un estudio que examinó específicamente la respuesta a estímulos auditivos looming en adultos con autismo mediante fMRI y pupilometría no encontró diferencias grupales en la activación de la amígdala (una de las principales dianas del CS), aunque sí observó una mayor respuesta en la ínsula del grupo autista tanto para condiciones de amenaza como seguras, sugiriendo la utilización de recursos cognitivos alternativos (Top, 2020). La conexión entre CS y alexitimia es aún más especulativa ya que se basa en que el CS se conecta con áreas emocionales, pero no existen estudios que midan directamente su actividad en personas con alexitimia. Si bien se ha documentado una asociación entre alexitimia y alteraciones en la conciencia interoceptiva en población autista (Bonete, Molinero & Ruisanchez, 2023), estos hallazgos provienen de estudios conductuales mediante cuestionarios, no de neuroimagen funcional del CS. El propio Jure reconoce que el colículo superior es "difícil de examinar en humanos con las técnicas actuales" (Jure, 2022, p. 2), lo que subraya el carácter hipotético de estas conexiones.</p>
+<p><strong>Problema de la direccionalidad.</strong> La teoría de la cascada del desarrollo propuesta por Jure (2022) asume una dirección predominantemente ascendente (subcorteza - corteza). Sin embargo, el estudio de Ferrarese y Asari (2025) demuestra una influencia igualmente importante en dirección descendente (corteza - subcorteza). Un modelo más realista debe incorporar influencias recíprocas y simultáneas, no una cascada unidireccional. Como señalan los propios autores, "la entrada cortical es crítica para la integración sensorial contextual en el colículo superior" (Ferrarese & Asari, 2025, p. 11).</p>
+
+<h2>Tesis 3</h2>
+<p><strong>“La investigación futura debe priorizar el estudio de las estructuras subcorticales y sus conexiones con la corteza.”</strong></p>
+<p>La tercera tesis constituye una recomendación programática. London y colaboradores (2024) argumentan que la mayoría de los estudios de neuroimagen en TEA se han centrado en la corteza por dificultades técnicas (tamaño, localización, movimiento fisiológico), pero nuevas metodologías (escaneo de alta resolución, tractografía, pupilometría, monitorización autonómica) permiten ahora explorar estas regiones (London et al., 2024, p. 3).</p>
+<p>Ferrarese y Asari (2025) ejemplifican el potencial de los modelos animales con manipulaciones genéticas y técnicas de imagen de última generación (calcio de dos fotones, optogenética) para establecer causalidad a nivel de circuitos (Ferrarese & Asari, 2025, p. 3).</p>
+<p>Jure (2022) y London et al. (2024) coinciden en que, dado que el CS y otras estructuras subcorticales son funcionales desde el nacimiento, las intervenciones dirigidas a estimular estas vías podrían ser más efectivas si se aplican en etapas críticas del desarrollo. Marcadores basados en el troncoencéfalo (reflejos pupilares, respuestas auditivas del tallo cerebral) podrían utilizarse para tamizaje neonatal (London et al., 2024, p. 3; Jure, 2022, pp. 11-12).</p>
+
+<h3>Análisis epistemológico</h3>
+<p><strong>Diagnóstico correcto, solución incompleta.</strong> La crítica al sesgo cortical es válida y necesaria. Sin embargo, la solución no es simplemente "estudiar más lo subcortical", sino integrar ambos niveles en un marco de circuitos y redes. El peligro es reemplazar un reduccionismo cortical por un reduccionismo subcortical igualmente empobrecedor. Como advierte Harré (2012), la integración debe ser genuina, "una ciencia híbrida que reúna los dominios biológico y cultural en una síntesis más poderosa que cualquier cosa que los psicólogos hayan alcanzado antes" (Harré & Moghaddam, 2012, p. 2).</p>
+<p><strong>Brecha de traducción animal-humano.</strong> Los modelos animales con manipulaciones genéticas permiten establecer causalidad a nivel de circuitos, pero la brecha con el TEA humano es enorme. Como señalan Kaur, Singh y Ethell (2025), estos modelos "no pueden ser usados para estudiar características humanas específicas tales como la maduración neuronal prolongada y atributos intrínsecos celulares, lo que plantea serias limitaciones a la translabilidad". Los ratones no tienen TEA; presentan fenotipos conductuales que se asemejan a algunos aspectos del trastorno, pero la complejidad del TEA humano (lenguaje, teoría de la mente, flexibilidad cognitiva) no puede modelarse en roedores. Esta brecha translacional ha sido caracterizada como uno de los "valles de la muerte" del continuo traslacional, donde tratamientos prometedores en modelos animales frecuentemente fallan en ensayos clínicos con pacientes (Meyer & Wohr, 2024). Por lo tanto, los hallazgos en animales deben tomarse como hipótesis mecanísticas, no como pruebas definitivas.</p>
+<p><strong>Optimismo metodológico.</strong> Las nuevas metodologías (escaneo de alta resolución, tractografía, pupilometría, monitorización autonómica) ofrecen oportunidades sin precedentes, pero no están exentas de limitaciones. La visualización de núcleos del troncoencéfalo en humanos sigue siendo técnicamente desafiante debido a su pequeño tamaño (aproximadamente del tamaño de un pulgar) y su ubicación profunda, lo que inherentemente reduce la relación señal-ruido en comparación con estructuras corticales (Faull, Campbell, & Clarke, 2023). A esto se suma el movimiento fisiológico derivado de los ciclos cardíaco y respiratorio, que genera fluctuaciones en la señal que pueden oscurecer los datos de interés si no se corrigen adecuadamente (Brooks, Faull, Pattinson, & Jenkinson, 2013). Si bien el ultra-alto campo magnético (7T) mejora la resolución, el rastreo de las estructuras más pequeñas requiere una optimización cuidadosa de los protocolos (Straub et al., 2019). La validación de marcadores tempranos (pupilometría, reflejos auditivos) requiere estudios longitudinales a gran escala aún no realizados (Bast et al., 2025).</p>
+
+<h2>Sobre el valor heurístico de las hipótesis subcorticales</h2>
+<p>A pesar de las limitaciones señaladas, los tres artículos analizados realizan contribuciones invalorables al desplazar el foco de atención hacia regiones cerebrales tradicionalmente ignoradas. La hipótesis de Jure (2022) destaca por su capacidad integradora: logra vincular teorías cognitivas del TEA (coherencia central débil, procesamiento facial, motivación social) con un sustrato neuroanatómico específico y temporalmente plausible (Jure, 2022, pp. 2-5). El estudio de Ferrarese y Asari (2025) ejemplifica el tipo de investigación mecanística que puede generar hipótesis contrastables en humanos. La síntesis de London y colaboradores (2024) ofrece una visión panorámica que conecta hallazgos genéticos, neuroanatómicos, fisiológicos y conductuales.</p>
+<p>En conjunto, considero que estos trabajos no deben leerse como la palabra final sobre el origen del autismo, sino como un correctivo necesario al sesgo cortical que ha dominado la investigación durante décadas. Su valor no reside en haber encontrado la "causa única" del TEA (falacia que hemos examinado en este mismo análisis) sino en ampliar el espacio de hipótesis plausibles y recordarnos que la explicación de un fenómeno tan complejo como el autismo requiere integrar múltiples niveles de análisis, desde el tronco encefálico hasta la corteza, y desde la neurobiología hasta la fenomenología clínica. En este sentido, el giro hacia lo subcortical no clausura la investigación, sino que la abre a nuevas preguntas: ¿cómo interactúan exactamente estas estructuras tempranas con el desarrollo cortical posterior? ¿Pueden diseñarse intervenciones que respeten la plasticidad del cerebro infantil sin caer en reduccionismos innecesarios? Sostengo que la respuesta a estas preguntas exigirá un abordaje interdisciplinario que articule una dimensión neurobiológica, con una psicológica, social y cualquier otra dimensión material requerida para dar cuenta de la multicausalidad del fenómeno del trastorno del espectro autista.</p>
+
+<h2>Referencias</h2>
+<ul>
+<li>Bast, N., Mason, L., Ecker, C., Baumeister, S., Banaschewski, T., Jones, E. J. H., ... & EU-AIMS LEAP Group. (2025). Locus coeruleus tonic upregulation increases selectivity to inconspicuous auditory information in autistic compared to non-autistic individuals: A combined pupillometry and electroencephalography study. <em>Molecular Autism</em>, 16(1), 41.</li>
+<li>Bennett, M. R., & Hacker, P. M. S. (2003). <em>Philosophical Foundations of Neuroscience</em>. Blackwell Publishing.</li>
+<li>Bonete, S., Molinero, C., & Ruisanchez, D. (2023). Interoceptive confusion, alexithymia, and emotional regulation in adults with autism spectrum disorder. <em>Behavioral Sciences</em>, 13(4), 312. https://doi.org/10.3390/bs13040312</li>
+<li>Brooks, J. C. W., Faull, O. K., Pattinson, K. T. S., & Jenkinson, M. (2013). Physiological noise in brainstem fMRI. <em>Frontiers in Human Neuroscience</em>, 7, 623.</li>
+<li>Faull, O. K., Campbell, J., & Clarke, W. (2023). Brainstem imaging. En <em>Reference Module in Neuroscience and Biobehavioral Psychology</em>. Elsevier.</li>
+<li>Ferrarese, R., & Asari, H. (2025). Circuit-specific mechanisms of contextual learning deficits in a Scn2a+/- mouse model of autism.</li>
+<li>Harré, R. (2012). Behind the mereological fallacy. <em>Philosophy</em>, 87(3), 1-16.</li>
+<li>Harré, R., & Moghaddam, F. M. (2012). <em>Psychology for the Third Millennium: Integrating Cultural and Neuroscience Perspectives</em>. SAGE Publications.</li>
+<li>Jure, R. (2022). La disfunción cerebral primitiva en el autismo: El rol del colículo superior. <em>Revista de Neuropsiquiatría Infantil</em>, 15(2), 1-15.</li>
+<li>Kaur, K., Singh, A., & Ethell, I. M. (2025). The evolving landscape of functional models of autism spectrum disorder. <em>Cells</em>, 14(12), 908.</li>
+<li>Khachadourian, V., Arildskov, E. S., Grove, J., O'Reilly, P. F., Buxbaum, J. D., Reichenberg, A., Sandin, S., Croen, L. A., Schendel, D., Hansen, S. N., & Janecka, M. (2025). Familial confounding in the associations between maternal health and autism. <em>Nature Medicine</em>, 31(3), 996-1007. https://doi.org/10.1038/s41591-024-03479-5</li>
+<li>London, E., Jure, R., Gaspar, P., Puelles, L., & Kulesza, R. (2024). Beyond the cortex: The role of brainstem and cerebellum in autism spectrum disorders. <em>Frontiers in Neuroscience</em>, 18, 1-8.</li>
+<li>McDonald, M. E., Pace, D., Blue, E. V., & Schwartz, D. B. (2012). Critical issues in causation and treatment of autism: Why fads continue to flourish. <em>Child & Family Behavior Therapy</em>, 34(4), 290-304. https://doi.org/10.1080/07317107.2012.732849</li>
+<li>Merabet, L. B., & Pascual-Leone, A. (2010). Neural reorganization following sensory loss: The opportunity of change. <em>Nature Reviews Neuroscience</em>, 11(1), 44-52.</li>
+<li>Meyer, U., & Wohr, M. (2024). Preclinical animal models and assays of neuropsychiatric disorders: Old problems and new vistas - introduction to the special issue. <em>Cognitive, Affective, & Behavioral Neuroscience</em>, 24, 187-190.</li>
+<li>Straub, S., Knowles, B. R., Flassbeck, S., Steiger, R., Ladd, M. E., & Gizewski, E. R. (2019). Mapping the human brainstem: Brain nuclei and fiber tracts at 3 T and 7 T. <em>NMR in Biomedicine</em>, 32(9), e4118.</li>
+<li>Top, D. N., Jr. (2020). <em>A fMRI of fear conditioning and auditory looming in autism spectrum disorder</em> (Doctoral dissertation). Brigham Young University. https://scholarsarchive.byu.edu/etd/8599/</li>
+</ul>
+
+</div>
+
+<!-- Navigation back to main page -->
+<div class="mt-16 pt-8 border-t border-outline-variant/20">
+<a href="index.html" class="inline-flex items-center gap-2 sans-label text-xs uppercase tracking-wider text-primary hover:text-outline transition-colors">
+<span class="material-symbols-outlined text-base">arrow_back</span> Volver al inicio
+</a>
+</div>
+</main>
+
+<!-- Footer -->
+<footer class="w-full py-20 px-12 flex flex-col md:flex-row justify-between items-center opacity-80 bg-stone-100 dark:bg-stone-950 border-t border-stone-200 dark:border-stone-800">
+<div class="mb-8 md:mb-0">
+<span class="text-stone-900 dark:text-stone-100 font-serif text-lg italic">The Monograph</span>
+<p class="font-sans text-[11px] uppercase tracking-[0.2em] text-stone-600 dark:text-stone-400 mt-2">© 2024 Scholarly Monograph. Todos los derechos reservados.</p>
+</div>
+<div class="flex gap-12">
+<a class="text-stone-500 dark:text-stone-400 font-sans text-[11px] uppercase tracking-[0.2em] hover:text-stone-950 dark:hover:text-stone-50 hover:underline decoration-stone-400 underline-offset-4" href="#">Política de privacidad</a>
+<a class="text-stone-500 dark:text-stone-400 font-sans text-[11px] uppercase tracking-[0.2em] hover:text-stone-950 dark:hover:text-stone-50 hover:underline decoration-stone-400 underline-offset-4" href="#">Términos de servicio</a>
+<a class="text-stone-500 dark:text-stone-400 font-sans text-[11px] uppercase tracking-[0.2em] hover:text-stone-950 dark:hover:text-stone-50 hover:underline decoration-stone-400 underline-offset-4" href="#">Contacto</a>
+<a class="text-stone-500 dark:text-stone-400 font-sans text-[11px] uppercase tracking-[0.2em] hover:text-stone-950 dark:hover:text-stone-50 hover:underline decoration-stone-400 underline-offset-4" href="#">Feed RSS</a>
+</div>
+</footer>
+</body></html>
